@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="colorAccent">#000000</color>
+    <color name="colorPrimary">#FFD700</color>
+    <color name="colorPrimaryDark">#C5A300</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="smart_fit_black">#000000</color>
+    <color name="smart_fit_yellow">#FFD700</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">JR FIT</string>
+    <style name="Theme.AcademiaApp" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

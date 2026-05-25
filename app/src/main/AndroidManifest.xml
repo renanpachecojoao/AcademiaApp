@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AcademiaApp">
+
+        <!-- Tela inicial -->
+        <activity android:name=".activity.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Activities de Alunos -->
+        <activity android:name=".activity.ListaAlunosActivity"/>
+        <activity android:name=".activity.FormAlunoActivity"/>
+
+        <!-- Activities de Planos -->
+        <activity android:name=".activity.ListaPlanosActivity"/>
+        <activity android:name=".activity.FormPlanoActivity"/>
+
+        <!-- Activities de Instrutores -->
+        <activity android:name=".activity.ListaInstrutoresActivity"/>
+        <activity android:name=".activity.FormInstrutorActivity"/>
+
+        <!-- Activities de Treinos -->
+        <activity android:name=".activity.ListaTreinosActivity"/>
+        <activity android:name=".activity.FormTreinoActivity"/>
+
+        <!-- Activities de Avaliacoes -->
+        <activity android:name=".activity.ListaAvaliacoesActivity"/>
+        <activity android:name=".activity.FormAvaliacaoActivity"/>
+
+        <!-- Activities de Aulas Coletivas -->
+        <activity android:name=".activity.ListaAulasColetivasActivity"/>
+        <activity android:name=".activity.FormAulaColetivaActivity"/>
+
+    </application>
+</manifest>

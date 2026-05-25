@@ -1,0 +1,132 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.academiaapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.academiaapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.academiaapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:4:5-45:19
+18        android:allowBackup="true"
+18-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\User\.gradle\caches\transforms-3\4b346bdb2a636a7c2d646e0226e6cd41\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="true"
+22        android:icon="@mipmap/ic_launcher"
+22-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:7:9-41
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:8:9-54
+25        android:supportsRtl="true"
+25-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:9:9-35
+26        android:testOnly="true"
+27        android:theme="@style/Theme.AcademiaApp" >
+27-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:10:9-49
+28
+29        <!-- Tela inicial -->
+30        <activity
+30-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:13:9-19:20
+31            android:name="com.example.academiaapp.activity.MainActivity"
+31-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:13:19-56
+32            android:exported="true" >
+32-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:14:13-36
+33            <intent-filter>
+33-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:15:13-18:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:16:17-68
+34-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:16:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:17:17-76
+36-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:17:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <!-- Activities de Alunos -->
+41        <activity android:name="com.example.academiaapp.activity.ListaAlunosActivity" />
+41-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:22:9-65
+41-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:22:19-63
+42        <activity android:name="com.example.academiaapp.activity.FormAlunoActivity" />
+42-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:23:9-63
+42-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:23:19-61
+43
+44        <!-- Activities de Planos -->
+45        <activity android:name="com.example.academiaapp.activity.ListaPlanosActivity" />
+45-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:26:9-65
+45-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:26:19-63
+46        <activity android:name="com.example.academiaapp.activity.FormPlanoActivity" />
+46-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:27:9-63
+46-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:27:19-61
+47
+48        <!-- Activities de Instrutores -->
+49        <activity android:name="com.example.academiaapp.activity.ListaInstrutoresActivity" />
+49-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:30:9-70
+49-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:30:19-68
+50        <activity android:name="com.example.academiaapp.activity.FormInstrutorActivity" />
+50-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:31:9-67
+50-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:31:19-65
+51
+52        <!-- Activities de Treinos -->
+53        <activity android:name="com.example.academiaapp.activity.ListaTreinosActivity" />
+53-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:34:9-66
+53-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:34:19-64
+54        <activity android:name="com.example.academiaapp.activity.FormTreinoActivity" />
+54-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:35:9-64
+54-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:35:19-62
+55
+56        <!-- Activities de Avaliacoes -->
+57        <activity android:name="com.example.academiaapp.activity.ListaAvaliacoesActivity" />
+57-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:38:9-69
+57-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:38:19-67
+58        <activity android:name="com.example.academiaapp.activity.FormAvaliacaoActivity" />
+58-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:39:9-67
+58-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:39:19-65
+59
+60        <!-- Activities de Aulas Coletivas -->
+61        <activity android:name="com.example.academiaapp.activity.ListaAulasColetivasActivity" />
+61-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:42:9-73
+61-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:42:19-71
+62        <activity android:name="com.example.academiaapp.activity.FormAulaColetivaActivity" />
+62-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:43:9-70
+62-->D:\Downloads\AcademiaApp\AcademiaApp\app\src\main\AndroidManifest.xml:43:19-68
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+66            android:authorities="com.example.academiaapp.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\User\.gradle\caches\transforms-3\ed25a7118ee3ce8f53b9073eba3c3476\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\User\.gradle\caches\transforms-3\b8b69fe4aa4fd4846bc93c174a1c3e04\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\User\.gradle\caches\transforms-3\b8b69fe4aa4fd4846bc93c174a1c3e04\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\User\.gradle\caches\transforms-3\b8b69fe4aa4fd4846bc93c174a1c3e04\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+74        </provider>
+75    </application>
+76
+77</manifest>

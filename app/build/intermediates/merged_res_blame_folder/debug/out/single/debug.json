@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_alunos.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_alunos.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_instrutores.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_instrutores.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_aula_coletiva.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_aula_coletiva.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_treino.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_treino.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_instrutor.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_instrutor.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_instrutor.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_instrutor.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_aluno.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_aluno.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.academiaapp-merged_res-30:/layout_activity_main.xml.flat",
+        "source": "com.example.academiaapp-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_plano.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_plano.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_avaliacao.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_avaliacao.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_treinos.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_treinos.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_avaliacoes.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_avaliacoes.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_avaliacao.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_avaliacao.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_aluno.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_aluno.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_item_treino.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\item_treino.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_plano.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_plano.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_planos.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_planos.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_lista_aulas.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_lista_aulas.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_form_aula_coletiva.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_form_aula_coletiva.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-merged_res-30:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.4\\com.example.academiaapp-main-32:\\layout\\activity_main.xml"
+    }
+]
